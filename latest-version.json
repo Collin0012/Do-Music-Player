@@ -1,14 +1,19 @@
 {
   "appId": "com.smartrevolve.domusic",
-  "latestVersion": "1.3.3",
+  "latestVersion": "1.3.4",
   "isUpdateAvailable": null,
   "mandatory": false,
   "releaseUrl": "https://play.google.com/store/apps/details?id=com.smartrevolve.domusic",
-  "releaseNotes": "🎵 Do Music Player v1.3.3
-• Improved pull-to-refresh text indicator
-• Search screen fixes and stability improvements
-• General app optimization and performance improvements
-• Various bug fixes across the entire app
+  "releaseNotes": "🎵 Do Music Player v1.3.4
+• Fixed a blank white screen that could appear when navigating back
+• Deleting songs now works reliably, including multiple selected songs
+• Favorites and Playlists now open instantly — no more loading every visit
+• Shuffle mode is now remembered between sessions
+• Redesigned mini player with a cleaner look
+• New optional animated progress bar (enable it in Settings — off by default)
+• App now follows your system's dark/light theme by default
+• Big performance boost: smaller app size and faster startup
+• Bug fixes and stability improvements
 
 Enjoy a faster, more reliable music player! 🎶",
   "publishedAt": "2026-12-26T12:00:00Z"
